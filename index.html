@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Anu ❤️</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ff9a9e,#fad0c4,#fbc2eb);
+min-height:100vh;
+padding:30px;
+overflow-x:hidden;
+}
+
+.container{
+max-width:850px;
+margin:auto;
+background:white;
+padding:40px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+text-align:center;
+}
+
+h1{
+color:#ff4081;
+font-size:3rem;
+margin-bottom:20px;
+}
+
+.news{
+background:#ffe94d;
+padding:15px;
+border-radius:10px;
+font-weight:bold;
+margin-bottom:20px;
+}
+
+.message{
+line-height:2;
+font-size:1.1rem;
+color:#444;
+}
+
+button{
+margin-top:25px;
+padding:15px 35px;
+border:none;
+border-radius:50px;
+background:#ff4081;
+color:white;
+font-size:18px;
+cursor:pointer;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+#gift{
+margin-top:20px;
+font-size:1.2rem;
+font-weight:bold;
+color:#e91e63;
+}
+
+.footer{
+margin-top:30px;
+font-style:italic;
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="news">
+🚨 BREAKING NEWS 🚨<br>
+Anika Mustafa is celebrating her birthday today! 🎂
+</div>
+
+<h1>🎂 Happy Birthday Anu 🎂</h1>
+
+<div class="message">
+
+Dear Anu ❤️,
+
+<br><br>
+
+🎉 HAPPY BIRTHDAYYYYYY!!! 🎉
+
+<br><br>
+
+Congratulations!
+
+You have successfully survived another year of life...
+
+and another year of tolerating me. 😂
+
+<br><br>
+
+Thank you for being such an amazing friend.
+
+Thank you for all the memories,
+all the laughter,
+and all the random conversations.
+
+💖
+
+<br><br>
+
+May your life be filled with happiness,
+success,
+peace,
+love,
+and unlimited cake. 🎂
+
+<br><br>
+
+And remember...
+
+You are getting older...
+
+but definitely not wiser. 😜😂
+
+</div>
+
+<button onclick="surprise()">🎁 Open Surprise</button>
+
+<div id="gift"></div>
+
+<div class="footer">
+
+<br><br>
+
+💌 Happy Birthday once again, Anu.
+
+<br><br>
+
+— Nusrat 🌸
+
+</div>
+
+</div>
+
+<script>
+
+const wishes = [
+"🍰 Don't forget to give cake to me!",
+"🎁 Friendship Level: Infinite ♾️",
+"😂 Officially older, not wiser!",
+"💖 You are an amazing friend!",
+"🎂 Enjoy your special day!"
+];
+
+function surprise(){
+document.getElementById("gift").innerHTML =
+wishes[Math.floor(Math.random()*wishes.length)];
+}
+
+</script>
+
+</body>
+</html>
